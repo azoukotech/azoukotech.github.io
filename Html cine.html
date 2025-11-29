@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Azouko-Tech</title>
+    <link rel="stylesheet" href="control_cine.css">
+</head>
+<body>
+ <header>
+ <nav>
+     <div class="menu">
+         <div  class="logo">
+             <a href="#">Azouko-Tech</a>
+         </div>
+         <div class="button"></div>
+         <ul>
+             <li><a href="Html cine.html" class="button">Accueil</a></li>
+             <li><a href="programmes.html" class="button">Nos Produits</a></li>
+             <li><a href="partenariat.html" class="button">Partenariat</a></li>
+             <li><a href="inscription.html" class="button" >Login</a></li>
+         </ul>
+     </div>
+ </nav>
+   <script language="JavaScript">
+     var button = document.querySelector('.button');
+     var menu = document.querySelector('.menu');
+     button.onclick = function(){
+       button.classList.toggle('active');
+       menu.classList.toggle('active');
+     }
+   </script>
+ <div class="img"></div>
+  <div class="center">
+     <div class="title">Chez Azouko Tech</div>
+     <div class="sub_title">L'Aéro-Informatique accessible a tous</div>
+
+     <div class="btns">
+         <button onclick="window.location.href='contact-us.html'">Nous Contacté</button>
+         <button>Se Connecté</button>
+     </div>
+ </header>
+</body>
+</html>
